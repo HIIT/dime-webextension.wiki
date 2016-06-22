@@ -20,4 +20,4 @@ Because this extension hasn't yet been added to the Chrome Web Store, you have i
 
 *Happy logging! :-)*
 
-[dime-logger.crx]: http://www.hiit.fi/g/reknow/software/dime-logger.crx
+[dime-logger.crx]: http://www.hiit.fi/g/reknow/software/dime-chrome-extension-v0.2.1.crx

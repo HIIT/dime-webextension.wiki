@@ -2,6 +2,8 @@
 
 Because this extension hasn't yet been added to the Chrome Web Store, you have install it manually as follows:
 
+- Open Chrome's Extensions page by going to *Settings* > *Extensions*, and remove any old version of this extension that you may have.
+
 - Click [dime-chrome-extension-v0.2.1.crx][crx-link] to download the extension file. Don't mind
   the warning from Chrome that Apps cannot be installed from this
   site.
@@ -10,7 +12,7 @@ Because this extension hasn't yet been added to the Chrome Web Store, you have i
   browser (e.g. click on the small arrow beside the download in the
   bottom of your Chrome window and click *Show in folder*).
 
-- Open Chrome's Extensions page by going to *Settings* > *Extensions*.
+- Open Chrome's Extensions page again.
 
 - Now drag the downloaded crx file to the Extensions
   page, it should now be automatically installed.

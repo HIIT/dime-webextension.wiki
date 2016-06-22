@@ -2,7 +2,7 @@
 
 Because this extension hasn't yet been added to the Chrome Web Store, you have install it manually as follows:
 
-- Click [dime-logger.crx][] to download the extension file. Don't mind
+- Click [dime-chrome-extension-v0.2.1.crx][crx-link] to download the extension file. Don't mind
   the warning from Chrome that Apps cannot be installed from this
   site.
 
@@ -20,4 +20,4 @@ Because this extension hasn't yet been added to the Chrome Web Store, you have i
 
 *Happy logging! :-)*
 
-[dime-logger.crx]: http://www.hiit.fi/g/reknow/software/dime-chrome-extension-v0.2.1.crx
+[crx-link]: http://www.hiit.fi/g/reknow/software/dime-chrome-extension-v0.2.1.crx
